@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMessaging", "SimpleMessaging\SimpleMessaging.csproj", "{F1AFC502-CACC-4174-9AFA-3271E5859720}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Formix.Messaging", "..\..\New folder\emporium3\EmporiumServer\Formix.Messaging\Formix.Messaging.csproj", "{7869FB90-5BB2-E729-2013-99AC3D9F276F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F1AFC502-CACC-4174-9AFA-3271E5859720}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1AFC502-CACC-4174-9AFA-3271E5859720}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1AFC502-CACC-4174-9AFA-3271E5859720}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1AFC502-CACC-4174-9AFA-3271E5859720}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7869FB90-5BB2-E729-2013-99AC3D9F276F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7869FB90-5BB2-E729-2013-99AC3D9F276F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7869FB90-5BB2-E729-2013-99AC3D9F276F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7869FB90-5BB2-E729-2013-99AC3D9F276F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9706CD1-E9A9-420B-A3B6-1F5764E2453A}
+	EndGlobalSection
+EndGlobal
